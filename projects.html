@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Lalityaraj Patel</title>
+  <meta name="description" content="Projects by Lalityaraj Patel: CareBot (Python), America Learns (ColdFusion) and CharmTex (ColdFusion).">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Lalityaraj Patel — Home"><span class="bracket">&lt;</span>Lalitya<span class="bracket">/&gt;</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm nav-resume" href="assets/Lalityaraj_Patel.pdf" download>Resume</a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow reveal">// projects.html</span>
+        <h1 class="page-title reveal" data-delay="60">Projects</h1>
+        <p class="page-lead reveal" data-delay="120">Production platforms I've worked on across healthcare, social impact and manufacturing.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0.5rem">
+      <div class="container">
+        <div class="filters reveal" role="group" aria-label="Filter projects by technology">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
+          <button class="filter-btn" type="button" data-filter="coldfusion" aria-pressed="false">ColdFusion</button>
+        </div>
+
+        <!-- CareBot -->
+        <article class="card project reveal" id="carebot" data-tech="python">
+          <div class="project-side">
+            <span class="project-index">01 / Healthcare</span>
+            <h2>CareBot</h2>
+            <p class="project-domain">Healthcare platform with AI-driven patient engagement</p>
+            <ul class="chips" aria-label="Technologies">
+              <li class="tag">Python</li><li class="tag">Webhooks</li><li class="tag">VAPI</li><li class="tag">RBAC</li>
+            </ul>
+            <div class="project-metric">
+              <div class="big">500+</div>
+              <div class="small">automated patient calls per week</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Highlights</h3>
+            <ul class="bullets">
+              <li>Integrated an AI voice bot (<strong>VAPI</strong>) handling <strong>500+ automated patient calls</strong> per week.</li>
+              <li>Created Python webhook services that process <strong>1K+ real-time call events</strong> daily.</li>
+              <li>Launched compliance tracking and reporting modules, replacing <strong>3 manual</strong> tracking processes.</li>
+              <li>Engineered an admin panel with CRUD operations and role-based access for <strong>4 user roles</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- America Learns -->
+        <article class="card project reveal" id="america-learns" data-tech="coldfusion">
+          <div class="project-side">
+            <span class="project-index">02 / Social impact</span>
+            <h2>America Learns</h2>
+            <p class="project-domain">Performance management platform for social impact and AmeriCorps programs</p>
+            <ul class="chips" aria-label="Technologies">
+              <li class="tag">ColdFusion</li><li class="tag">SQL Server</li><li class="tag">SignNow API</li><li class="tag">Email/SMS</li>
+            </ul>
+            <div class="project-metric">
+              <div class="big">50K+</div>
+              <div class="small">users on the platform</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Highlights</h3>
+            <ul class="bullets">
+              <li>Architected volunteer management and role-based permission modules for <strong>50K+ users</strong>.</li>
+              <li>Automated document generation and e-signatures via the <strong>SignNow API</strong>, cutting paperwork time by <strong>60%</strong>.</li>
+              <li>Configured scheduled Email/SMS reminders, sending <strong>10K+ messages</strong> monthly to volunteers and staff.</li>
+              <li>Streamlined reporting modules and optimized SQL Server queries, reducing load times by <strong>50%</strong>.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- CharmTex -->
+        <article class="card project reveal" id="charmtex" data-tech="coldfusion">
+          <div class="project-side">
+            <span class="project-index">03 / Manufacturing</span>
+            <h2>CharmTex</h2>
+            <p class="project-domain">CRM and sales platform for a correctional supplies manufacturer</p>
+            <ul class="chips" aria-label="Technologies">
+              <li class="tag">ColdFusion</li><li class="tag">MySQL</li><li class="tag">Chart.js</li><li class="tag">Import/Export</li>
+            </ul>
+            <div class="project-metric">
+              <div class="big">10+</div>
+              <div class="small">dashboards &amp; business reports</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Highlights</h3>
+            <ul class="bullets">
+              <li>Created customer, contact, and sales assignment modules with advanced filtering for <strong>1,000+ accounts</strong>.</li>
+              <li>Designed <strong>10+ dashboards</strong> and business reports using <strong>Chart.js</strong> for the sales team.</li>
+              <li>Implemented customer-company data sync, keeping <strong>5K+ records</strong> consistent across systems.</li>
+              <li>Built import/export features for sales data and accelerated MySQL queries by <strong>30%</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="eyebrow">// let's talk</span>
+          <h2>Interested in working together?</h2>
+          <p>I'd love to hear about your project or team.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Lalitya · Software Engineer · India</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/lalityaraj-patel" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:lalityapatel99@gmail.com">Email</a></li>
+        <li><a href="assets/Lalityaraj_Patel.pdf" download>Resume</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="icon-btn to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
